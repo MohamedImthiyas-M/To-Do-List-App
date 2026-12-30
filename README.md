@@ -10,7 +10,7 @@ A single-screen Flutter To-Do List app built with a separate `TodoItem` data mod
 
 <!-- Upload your mobile preview screenshot to the repo root as screenshot.png -->
 <p align="center">
-  <img src="screenshot.png" alt="To-Do List App mobile preview" width="320" />
+  <img src="Screenshot.png" alt="To-Do List App mobile preview" width="320" />
 </p>
 
 ## Features
